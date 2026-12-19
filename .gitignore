@@ -29,3 +29,5 @@ node_modules/
 dist/
 target/
 showcase/tauri/sidecar/coverage/
+# Google App Engine generated folder
+appengine-generated/
