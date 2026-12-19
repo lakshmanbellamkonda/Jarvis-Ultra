@@ -198,7 +198,7 @@ export function createLiveCall({ makeBrain, ui, send, ask, toClassic, anim = () 
   async function fail(reason, message) {
     if (brain) { hangUp(reason); log('live_error', { reason, message: String(message ?? '').slice(0, 200) }); }
     const yes = await ask({ placeholder: liveErrorText(reason), choices: [SWITCH_TO_CLASSIC, 'Not now'] });
-    if (yes) toClassic();
+    if (yes === 'yes') toClassic();
   }
 
   return {

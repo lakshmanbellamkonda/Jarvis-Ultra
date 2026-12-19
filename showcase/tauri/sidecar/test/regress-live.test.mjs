@@ -376,7 +376,7 @@ const callSetup = ({ makeBrain, answer = null, tools = [], holdMs } = {}) => {
 };
 
 { // The brain can't be made at all (the key lookup throws): the card offers Classic and the overlay shows closed.
-  const { call, uis, asks, switched } = callSetup({ answer: true, makeBrain: async () => { throw new Error('ENOTFOUND generativelanguage.googleapis.com'); } });
+  const { call, uis, asks, switched } = callSetup({ answer: 'yes', makeBrain: async () => { throw new Error('ENOTFOUND generativelanguage.googleapis.com'); } });
   await call.toggle();
   await until(() => asks.length === 1);
   assert.equal(asks[0].placeholder, liveErrorText('network'));
@@ -393,7 +393,7 @@ const callSetup = ({ makeBrain, answer = null, tools = [], holdMs } = {}) => {
 }
 
 { // A dropped call (no resumption handle) hangs up, logs the error and offers Classic; "Not now" keeps Live.
-  const { t, call, asks, switched, logs, sends } = callSetup({ answer: false });
+  const { t, call, asks, switched, logs, sends } = callSetup({ answer: 'Not now' });
   await call.toggle();
   await until(() => t.calls.length === 1 && call.open);
   await until(() => sends.some((m) => m.on === true));
