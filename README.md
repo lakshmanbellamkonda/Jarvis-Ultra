@@ -14,7 +14,7 @@
 <img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0-0969da?style=flat-square">
 </p>
 
-<p>⭐ Star it · <a href="https://www.skool.com/erictech">Join the community →</a></p>
+<p><a href="https://github.com/lakshmanbellamkonda/Jarvis-Ultra">⭐ Star Jarvis-Ultra</a></p>
 
 <p>🎤 DevFest Vancouver 2026 talk: <a href="slides/Gemini%20Live%20Agents.pdf"><strong>Gemini Live Agents slides (PDF)</strong></a> · <a href="slides/">deck folder</a></p>
 
@@ -27,20 +27,20 @@
 macOS and Linux:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.sh | bash
+curl -fsSL https://raw.githubusercontent.com/lakshmanbellamkonda/Jarvis-Ultra/main/get.sh | bash
 ```
 
 Windows (PowerShell):
 
 ```powershell
-curl.exe -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.ps1 | powershell -NoProfile -ExecutionPolicy Bypass -Command -
+curl.exe -fsSL https://raw.githubusercontent.com/lakshmanbellamkonda/Jarvis-Ultra/main/get.ps1 | powershell -NoProfile -ExecutionPolicy Bypass -Command -
 ```
 
 Build from source instead:
 
 ```bash
-git clone https://github.com/EricTechPro/jarvis.git
-cd jarvis/showcase/tauri
+git clone https://github.com/lakshmanbellamkonda/Jarvis-Ultra.git
+cd Jarvis-Ultra/showcase/tauri
 (cd sidecar && npm ci && npm test)
 ./build.sh
 ```
@@ -141,6 +141,6 @@ Risky things start off. Defaults:
 - License: [AGPL-3.0](LICENSE). Share source if you ship changes
 - Other licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 
-<sub>Art by Ken Kai. Not affiliated with Marvel, Disney or Valve. [Takedown request](https://github.com/EricTechPro/jarvis/issues)</sub>
+<sub>Art by Ken Kai. Not affiliated with Marvel, Disney or Valve. [Takedown request](https://github.com/lakshmanbellamkonda/Jarvis-Ultra/issues)</sub>
 
-<p align="center"><sub>Made by Eric Tech</sub></p>
+<p align="center"><sub>Maintained by Lakshman Bellamkonda</sub></p>
